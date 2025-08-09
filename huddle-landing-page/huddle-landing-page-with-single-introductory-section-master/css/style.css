@@ -1,0 +1,92 @@
+body {
+    font-family: "Open Sans", sans-serif;
+    background: url('../images/bg-desktop.svg') no-repeat center center;
+    background-size: cover;
+    background-color: hsl(257, 40%, 49%);
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 2rem;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header img {
+    width: 200px;
+}
+
+.main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 4rem;
+  flex-wrap: wrap;
+}
+
+.illustration img {
+    max-width: 100%;
+    width: 600px;
+}
+
+.content {
+  max-width: 500px;
+}
+
+ .content h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+
+.content p {
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.btn {
+  background: white;
+  color: hsl(257, 40%, 49%);
+  padding: 0.8rem 3rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s, color 0.3s;
+}
+
+.btn:hover {
+  background: hsl(300, 69%, 71%);
+  color: white;
+}
+
+.footer {
+  position: absolute;
+  bottom: 2rem;
+  right: 2rem;
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+.social-links li a {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  border: 1px solid white;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 40px;
+  color: white;
+  font-size: 1rem;
+  transition: background 0.3s, color 0.3s;
+}
+
+.social-links li a:hover {
+  background: white;
+  color: hsl(257, 40%, 49%);
+}
